@@ -2,7 +2,6 @@ const formEl = document.getElementById("unlock-form");
 const passwordEl = document.getElementById("password");
 const cardEl = document.getElementById("card");
 const quoteEl = document.getElementById("quote-text");
-const authorEl = document.getElementById("quote-author");
 const buttonEl = document.getElementById("another-button");
 const statusEl = document.getElementById("status");
 
@@ -21,10 +20,9 @@ function pickNextIndex() {
 function showQuote() {
   const index = pickNextIndex();
   lastIndex = index;
-  const { text, author } = quotes[index];
+  const { text } = quotes[index];
 
   quoteEl.textContent = text;
-  authorEl.textContent = author;
 
   cardEl.classList.remove("bounce");
   // Force reflow so the animation restarts on every click.
