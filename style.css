@@ -10,6 +10,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -109,6 +113,34 @@ body {
 
 .button:active {
   transform: translateY(0);
+}
+
+.unlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.password {
+  width: 100%;
+  max-width: 320px;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-size: 1.05rem;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--card-bg);
+  text-align: center;
+}
+
+.password:focus {
+  outline: none;
+  border-color: var(--accent-dark);
+}
+
+.unlock .button {
+  margin-top: 16px;
 }
 
 .status {

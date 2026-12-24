@@ -20,12 +20,17 @@
       <h1 class="title">Pohotovostní komplimenty <span class="title-name">pro Markétku</span></h1>
       <p class="subtitle">Skutečné věci, které o tobě říkají skuteční lidé.</p>
 
-      <section class="card" id="card">
-        <p class="quote" id="quote-text">Načítám něco hezkého…</p>
+      <form class="unlock" id="unlock-form">
+        <input class="password" id="password" type="password" placeholder="Heslo" autocomplete="current-password" required />
+        <button class="button" type="submit">Otevřít 💛</button>
+      </form>
+
+      <section class="card" id="card" hidden>
+        <p class="quote" id="quote-text"></p>
         <p class="author" id="quote-author"></p>
       </section>
 
-      <button class="button" id="another-button" type="button">Ukaž mi další 💛</button>
+      <button class="button" id="another-button" type="button" hidden>Ukaž mi další 💛</button>
 
       <p class="status" id="status" role="status" aria-live="polite"></p>
     </main>
